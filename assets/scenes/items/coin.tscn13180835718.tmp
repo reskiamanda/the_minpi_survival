@@ -1,0 +1,69 @@
+[gd_scene load_steps=14 format=3 uid="uid://c01hh42v1j5li"]
+
+[ext_resource type="Script" uid="uid://bwrio7j8tf6dk" path="res://scripts/coin.gd" id="1_byeky"]
+[ext_resource type="Texture2D" uid="uid://cq5hf7763x2cx" path="res://assets/items/coin1.png" id="2_kkxc7"]
+[ext_resource type="Texture2D" uid="uid://dvquag8wy4dya" path="res://assets/items/coin2.png" id="3_hc4uv"]
+[ext_resource type="Texture2D" uid="uid://bynxsr6ynxxk0" path="res://assets/items/coin3.png" id="4_va1f1"]
+[ext_resource type="Texture2D" uid="uid://c6y0i8gw12quk" path="res://assets/items/coin4.png" id="5_pe0em"]
+[ext_resource type="Texture2D" uid="uid://b30ycjea2k3ko" path="res://assets/items/coin5.png" id="6_o7882"]
+[ext_resource type="Texture2D" uid="uid://d0t0qwi84jm4x" path="res://assets/items/coin6.png" id="7_n1ndv"]
+[ext_resource type="Texture2D" uid="uid://b36oedtfrtuch" path="res://assets/items/coin7.png" id="8_xp734"]
+[ext_resource type="Texture2D" uid="uid://qstv5covauoq" path="res://assets/items/coin8.png" id="9_wrt2m"]
+[ext_resource type="Texture2D" uid="uid://dpiu65ajpain4" path="res://assets/items/coin9.png" id="10_dt3av"]
+[ext_resource type="Texture2D" uid="uid://d2o6unudsinxw" path="res://assets/items/coin10.png" id="11_554x7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cguv7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_kkxc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hc4uv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_va1f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pe0em")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_o7882")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_n1ndv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xp734")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wrt2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_dt3av")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_554x7")
+}],
+"loop": true,
+"name": &"spin",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_psnhu"]
+radius = 16.0
+
+[node name="Coin" type="Area2D"]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_byeky")
+
+[node name="CoinSprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(591.5, 329)
+scale = Vector2(1, 0.75)
+sprite_frames = SubResource("SpriteFrames_cguv7")
+animation = &"spin"
+
+[node name="CoinCollider" type="CollisionShape2D" parent="."]
+position = Vector2(592, 330)
+scale = Vector2(0.5, 0.5)
+shape = SubResource("CircleShape2D_psnhu")

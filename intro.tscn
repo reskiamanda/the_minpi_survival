@@ -1,0 +1,284 @@
+[gd_scene load_steps=10 format=3 uid="uid://3leifgofjble"]
+
+[ext_resource type="Script" uid="uid://s3d7ha8qhigt" path="res://intro.gd" id="1_s2ta7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ayt76"]
+font_size = 20
+
+[sub_resource type="FontVariation" id="FontVariation_s2ta7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7a8ye"]
+font = SubResource("FontVariation_s2ta7")
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_s2ta7"]
+line_spacing = 50.0
+font_size = 30
+shadow_color = Color(0, 0, 0, 0.95000005)
+
+[sub_resource type="LabelSettings" id="LabelSettings_0a7ni"]
+line_spacing = 2.0
+paragraph_spacing = 1.0
+font_size = 20
+
+[sub_resource type="Animation" id="Animation_7a8ye"]
+resource_name = "intro_sequence"
+length = 20.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/Narasi1:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.01, 0.98, 1, 5.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.18281268, 0.5137611, 0.57214785, 0), Color(0.60124344, 0.012920001, 0.17558163, 1), Color(0.60124344, 0.012920022, 0.17558163, 1), Color(0.60038817, 0.012920001, 0.17558163, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/Narasi2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1, 3.1333334, 5.4333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.52508664, 0.09985284, 0.16007765, 0), Color(0.8865197, 0.09985284, 0.16007765, 1), Color(0.8865197, 0.09985284, 0.16007765, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Narasi3:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(5.4333334, 6.5, 7.7),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.3765157, 0.025840001, 0.025840001, 0), Color(0.33890283, 0.025840001, 0.025840001, 1), Color(0.33715135, 0.025840001, 0.025840001, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CanvasLayer/Narasi4:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(6.5, 8.6, 10.233334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(0.6783956, 0, 0.02886632, 1), Color(0.67851543, 0, 0.025840001, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("CanvasLayer/StartButton:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(10.8, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.95234615, 0.24780053, 0.1931151, 0), Color(0.7152409, 0.025840001, 0.012920001, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("CanvasLayer/ExitButton:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(10.8, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.9920456, 0.9804042, 0.97633153, 0), Color(0.73337764, 0.06100855, 0.15170373, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_0a7ni"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/Narasi1:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.18281268, 0.5137611, 0.57214785, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/Narasi2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.52508664, 0.09985284, 0.16007765, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Narasi3:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.3765157, 0.025840001, 0.025840001, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CanvasLayer/Narasi4:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("CanvasLayer/StartButton:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.95234615, 0.24780053, 0.1931151, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("CanvasLayer/ExitButton:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.9920456, 0.9804042, 0.97633153, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y72e6"]
+_data = {
+&"RESET": SubResource("Animation_0a7ni"),
+&"intro_sequence": SubResource("Animation_7a8ye")
+}
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_s2ta7")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = 339.0
+offset_top = 177.0
+offset_right = 874.0
+offset_bottom = 451.0
+color = Color(0.8009277, 0.86727256, 0.99832124, 1)
+
+[node name="Narasi1" type="Label" parent="CanvasLayer"]
+modulate = Color(0.18281268, 0.5137611, 0.57214785, 0)
+clip_contents = true
+custom_minimum_size = Vector2(20, 20)
+offset_left = 371.0
+offset_top = 219.0
+offset_right = 846.0
+offset_bottom = 284.0
+text = "\"Di suatu tempat antara mimpi dan kenyataan…\"
+"
+label_settings = SubResource("LabelSettings_ayt76")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Narasi2" type="Label" parent="CanvasLayer"]
+modulate = Color(0.52508664, 0.09985284, 0.16007765, 1)
+offset_left = 307.0
+offset_top = 297.0
+offset_right = 920.0
+offset_bottom = 387.0
+text = "\"Ada sebuah ruang yang hanya muncul ketika hati 
+sedang tidak baik-baik saja.\"
+"
+label_settings = SubResource("LabelSettings_7a8ye")
+horizontal_alignment = 1
+
+[node name="Narasi3" type="Label" parent="CanvasLayer"]
+modulate = Color(0.3765157, 0.025840001, 0.025840001, 0)
+clip_contents = true
+custom_minimum_size = Vector2(20, 20)
+offset_left = 397.0
+offset_top = 273.0
+offset_right = 825.0
+offset_bottom = 407.0
+text = "MINPI
+"
+label_settings = SubResource("LabelSettings_s2ta7")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Narasi4" type="Label" parent="CanvasLayer"]
+modulate = Color(1, 1, 1, 0)
+clip_contents = true
+custom_minimum_size = Vector2(20, 20)
+offset_left = 398.0
+offset_top = 238.0
+offset_right = 826.0
+offset_bottom = 421.0
+text = "\"Tempat di mana bayangan rasa takut berubah menjadi rintangan, dan keberanian kecil bisa mengubah segalanya.\"
+
+"
+label_settings = SubResource("LabelSettings_0a7ni")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="StartButton" type="Button" parent="CanvasLayer"]
+modulate = Color(0.95234615, 0.24780053, 0.1931151, 0)
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -167.0
+offset_top = 277.0
+offset_right = -23.0
+offset_bottom = 349.0
+grow_horizontal = 2
+text = "Mulai Tantangan
+"
+
+[node name="ExitButton" type="Button" parent="CanvasLayer"]
+modulate = Color(0.9920456, 0.9804042, 0.97633153, 0)
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 76.0
+offset_top = 275.0
+offset_right = 220.0
+offset_bottom = 347.0
+grow_horizontal = 2
+text = "Keluar dari Minpi
+"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_y72e6")
+}
+playback_auto_capture_duration = 1.0

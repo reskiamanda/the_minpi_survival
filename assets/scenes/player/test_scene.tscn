@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://blns6awg4rl1s"]
+
+[ext_resource type="PackedScene" uid="uid://17pedqk37oi3" path="res://assets/scenes/player/player.tscn" id="1_n1dvt"]
+[ext_resource type="PackedScene" uid="uid://c01hh42v1j5li" path="res://assets/scenes/items/coin.tscn" id="2_mjqjl"]
+
+[node name="test_scene" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_n1dvt")]
+
+[node name="Coin" parent="." instance=ExtResource("2_mjqjl")]
+position = Vector2(152, -64)
